@@ -19,7 +19,7 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 
 ## PROGRAM
 
-
+```
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -145,6 +145,7 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
   </script>
 </body>
 </html>
+```
 #output
 [JavaScript_Calculator_Main.html](https://github.com/user-attachments/files/36077532/JavaScript_Calculator_Main.html)
 
